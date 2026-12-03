@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aristos Council: stock research in plain view | Kayvon Salari</title>
-  <meta name="description" content="A stock research tool that uses fixed rules for every buy, hold or sell call, while AI only writes the explanation." />
+  <meta name="description" content="A stock research tool built around one straightforward question: will this company make money if I buy it at today's price? Fixed rules do the checking. AI writes the explanation." />
   <link rel="canonical" href="https://kayvonsalari.com/projects/aristos-council/" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%231d6fd0'/><text x='32' y='46' font-family='Georgia,serif' font-size='42' font-weight='700' text-anchor='middle' fill='white'>K</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -31,85 +31,110 @@
     <header class="p-head">
       <svg class="p-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#7FB2FF"/><path d="M15.89 7.5 23.6 24.36H19.37L14.46 12.05ZM10.82 22.78Q10.62 23.25 10.74 23.58Q10.86 23.91 11.15 24.09Q11.43 24.26 11.72 24.26H11.93V24.5H6.87V24.26Q6.87 24.26 6.97 24.26Q7.08 24.26 7.08 24.26Q7.62 24.26 8.2 23.92Q8.78 23.58 9.16 22.78ZM15.89 7.5 15.98 10.39 10.12 24.43H8.41L14.52 10.59Q14.59 10.46 14.77 10.07Q14.94 9.67 15.14 9.17Q15.35 8.68 15.51 8.22Q15.67 7.76 15.68 7.5ZM18.38 18.87V19.87H11.42V18.87ZM18.72 22.78H22.87Q23.25 23.58 23.83 23.92Q24.4 24.26 24.94 24.26Q24.94 24.26 25.04 24.26Q25.13 24.26 25.13 24.26V24.5H17.61V24.26H17.83Q18.29 24.26 18.65 23.87Q19.01 23.48 18.72 22.78Z" fill="#0E1217"/></svg>
       <p class="p-sector">Investment Intelligence</p>
-      <h1>Aristos Council: stock research you can check</h1>
-      <p class="p-lead">A stock research tool that uses fixed rules for every buy, hold or sell call, while AI only writes the explanation.</p>
+      <h1>Aristos Council: Stock Research You Can Check</h1>
+      <p class="p-lead">A stock research tool built around one straightforward question: will this company make money if I buy it at today's price? Fixed rules do the checking. AI writes the explanation.</p>
       
     </header>
 
     <div class="p-body">
       <section class="p-section">
         <h2><span>01</span>The problem</h2>
-        <p>AI tools often give opinions on stocks. The problem is that you cannot see where the opinion came from. Ask the same question twice and you may get two different answers, and a confident sentence can rest on a number the model got wrong. For anyone who has to stand behind a decision, that is not enough.</p>
+        <p>The problem with AI tools that analyse stocks is that it is often difficult to see how they reached their conclusions.</p><p>Ask the same question twice and you may get different answers. A confident recommendation might even be based on a financial figure the model has got wrong.</p><p>For anyone who has to understand and stand behind an investment decision, that is not good enough.</p><p>I wanted to explore whether I could build something different. A system that could use AI to make financial analysis easier to understand, without relying on AI to make decisions that should be based on evidence and calculations.</p>
       </section>
       <section class="p-section">
         <h2><span>02</span>What it does</h2>
-        <p>You choose a company, or a list of companies. Aristos finds the right comparison group from its own table of about 25,000 listed companies, matched by industry and size, and runs the company through a set of stock strategies. Each strategy asks one plain question, such as “is this company cheap and good?”, “is it growing fast at a fair price?”, “does it pay a steady income?” or “is it a durable business?”. A separate check asks “are the profits real?” and marks any doubts.</p><p>Each strategy gives a result, and the final view is a simple majority. The report starts with a short answer and a plain story of why, with the detailed workings folded underneath for anyone who wants them.</p>
+        <p>You choose a company. Aristos starts by checking whether its financial accounts can be trusted and whether there are signs that it could run into financial trouble.</p><p>Companies that fail these checks are ruled out, with the reason clearly shown.</p><p>For companies that pass, Aristos asks a different question: at today's share price, can this company deliver a fair annual return, assuming its growth continues?</p><p>A fair return is defined as the government bond rate plus 5 percentage points. The additional 5 points represent the extra return expected for taking the risk of owning shares rather than government bonds.</p><p>The tool also shows how each company compares with its competitors and how its share price has performed. These measures provide useful context, but they have no influence on the final decision. Banks and insurers are excluded because the methodology does not fit them.</p><p>The report starts with a straightforward conclusion, such as “Sound company, but too expensive at today's price”. It then explains the reasoning in plain English. The detailed calculations and supporting evidence sit underneath for anyone who wants to examine how the conclusion was reached.</p><p>The aim is to make the result accessible without hiding the workings.</p>
       </section>
       <section class="p-section">
         <h2><span>03</span>How it works</h2>
-        <p>The results come from maths that gives the same answer every time, and any past result can be replayed later to the exact same answer. AI is only allowed to write. A separate checker reads every sentence the AI wrote, compares it with the numbers, and flags anything that does not match. When data is missing or looks wrong, Aristos says so and leaves the company out rather than guessing.</p><p>Each strategy has been tested against ten years of history in each industry, and the report shows that track record honestly, including when a strategy showed no real advantage. For a second opinion, a panel of three AI models from different companies can review a company blind. Their views are shown but get no vote until they have built a year of results.</p><p>This design came from an experiment. I first let groups of AI agents make the calls themselves, ran it across 17 such groups, and found their judgement was not reliable enough. So the AI was moved from judge to writer. That rule, “the maths judges, the AI writes”, runs through the whole system.</p>
+        <p>The results come from mathematical rules that produce the same answer every time. Any historical result can also be replayed later and reproduced exactly.</p><p>AI has a deliberately limited role. One model writes a plain-English summary, while a separate checker compares every sentence against the underlying numbers and flags anything that does not match.</p><p>When data is missing or looks wrong, Aristos says so and leaves the company out rather than guessing.</p><p>But the system did not start this way. Getting to this architecture involved changing direction more than once.</p><p>The first version approached the problem differently. It compared each company with its competitors and ran several stock strategies against ten years of historical data. The objective was to find out whether a combination of established investment approaches could identify companies that would outperform their industry.</p><p>The results were disappointing. The strategies showed no meaningful advantage over simply owning the whole industry. Rather than trying to engineer a better-looking result, I reported the finding openly.</p><p>That forced a rethink of the original question.</p><p>Instead of asking whether a company could outperform its competitors, I shifted the focus to something more fundamental: would buying this company at today's price deliver a worthwhile return?</p><p>The way AI was used also changed through experimentation.</p><p>In an earlier version, I gave groups of AI agents responsibility for analysing companies and making investment decisions. The idea was to create a council of specialists, each examining the company from a different perspective, debating the findings and reaching a collective judgement.</p><p>I tested 17 such councils. Their judgement was not reliable enough to justify giving them that responsibility.</p><p>So I changed their role. AI was moved from decision-maker to writer. Mathematical rules now determine the result, and AI explains it.</p><p>That became the central design principle of Aristos:</p><p><strong>The maths judges, the AI writes.</strong></p>
       </section>
       <section class="p-section">
         <h2><span>04</span>What came out of it</h2>
-        <p>A working tool with more than 5,000 automated tests, used on real company and fund analysis and now being prepared for a small group of outside testers. It is also my clearest example of the approach I recommend to clients: use AI where it is strong, and keep decisions where you can check them.</p>
+        <p>The result is a working tool with more than 5,000 automated tests. It is now running with a small group of invited testers, who log in using a one-time code sent to their email.</p><p>But the project produced something beyond the application itself. It became a practical demonstration of how I think AI systems should be designed.</p><p>AI is useful when it is applied to tasks it handles well. It is much less suitable as an unchecked authority over decisions that need to be consistent, explainable and supported by evidence.</p><p>This is the approach I recommend to clients: use AI where it is strong, and keep important decisions within systems where the reasoning can be checked.</p>
       </section>
       <section class="p-section">
         <h2><span>05</span>What I learned</h2>
         <h3>I built an AI stock council, measured it, demoted it, and published the null</h3>
         <p><em>A case study on Aristos, a stock-analysis project, and what five months of building taught me about proving a signal exists before engineering around it.</em></p>
         <h3>The goal</h3>
-        <p>I wanted a tool that helps me judge a single company before I buy it: are the accounts sound, what growth does the price already assume, and how does the company compare with its rivals? The original idea went further. A council of AI specialists would debate each company and produce a call: BUY, HOLD or SELL.</p>
+        <p>I started with a fairly straightforward ambition: build a tool that would help me judge a company before investing in it.</p>
+        <p>Were its accounts sound? What level of growth did the current share price already assume? How did the company compare with its competitors?</p>
+        <p>I wanted to bring different perspectives together rather than rely on a single measure. The original idea was to create a council of AI specialists that would examine each company, debate the evidence and produce a BUY, HOLD or SELL decision.</p>
+        <p>It was an interesting architectural challenge. But there was a more important question behind it: could the approach actually identify companies that were worth buying?</p>
+        <p>That question eventually became more important than the original design.</p>
         <h3>What I built</h3>
-        <p>Over five months I built roughly 69,000 lines of code, 75,000 lines of tests and 7,500 lines of documentation, for a single user. The main pieces:</p>
+        <p>Over five months, I built roughly 69,000 lines of code, 75,000 lines of tests and 7,500 lines of documentation, for a single-user application.</p>
+        <p>The main components included:</p>
         <ul>
-          <li>A company page with an accounts-quality check, a reverse-valuation view (what growth the current price needs) and a comparison with rivals.</li>
-          <li>An exclusion gate that flags companies with warning signs before they reach the ranking.</li>
-          <li>A ranking and valuation core, with its rules written in two frozen definition files.</li>
-          <li>A backtest harness (a backtest replays the rules on past data to see how they would have done) and two forward tests, a scoreboard and a judge panel, that score live picks on dates fixed in advance.</li>
-          <li>Careful data handling. Missing figures abstain instead of becoming false failures, and currencies, duplicates and stock splits are handled explicitly.</li>
+          <li><strong>A company analysis page:</strong> covering the quality of a company's accounts, reverse valuation (what level of growth the current share price already assumes) and a comparison with its competitors.</li>
+          <li><strong>An exclusion gate:</strong> designed to identify companies with financial warning signs before they reach the ranking process.</li>
+          <li><strong>A ranking and valuation engine:</strong> with the underlying rules documented in two frozen definition files.</li>
+          <li><strong>A backtesting framework and forward tests:</strong> a backtest replays the rules against historical data to see how they would have performed. The system also includes two forward tests, a scoreboard and a judge panel, which score live selections against dates fixed in advance.</li>
+          <li><strong>Explicit data-quality controls:</strong> missing figures result in an abstention rather than an automatic failure. Currencies, duplicate records and stock splits are handled explicitly.</li>
         </ul>
+        <p>The intention was to build something that could be examined and challenged, not simply a tool that produced plausible-looking investment recommendations.</p>
         <h3>What I measured</h3>
-        <p>I treated the project as a hypothesis, not a product: do these rules pick companies that beat their industry?</p>
+        <p>I treated the project as a hypothesis rather than a product: do these rules identify companies that outperform their industry?</p>
+        <p>That meant testing the assumptions behind the system, including the part I had originally expected to be its most interesting feature, the AI council itself.</p>
         <ol>
-          <li>I measured the AI council, and demoted it. In a controlled experiment across 17 councils, the council did not earn its place. One audited model call now writes the narrative, and code checks every claim it makes.</li>
-          <li>I wrote the rules down before running the tests. This is called pre-registration: fixing the rules in advance so they can't be tuned to fit the answer. The backtest definitions were frozen first.</li>
-          <li>I published a null result, meaning the test found no evidence of an advantage. Over ten years, the headline verdict ("clears the hurdle") finished about half a point behind a simple "cheapest third" screen and added no steady return over it.</li>
+          <li><strong>I measured the AI council and demoted it.</strong> In a controlled experiment across 17 councils, the council did not earn its place in the decision-making process. One audited model call now writes the narrative, and code checks every claim it makes.</li>
+          <li><strong>I fixed the rules before running the tests.</strong> This is called pre-registration. It means defining the rules and methodology in advance, so they cannot be adjusted afterwards to fit the results. The backtest definitions were frozen first.</li>
+          <li><strong>I published a null result.</strong> In other words, the test found no evidence of an investment advantage. Over ten years, the headline verdict, "clears the hurdle", finished about half a percentage point behind a simple "cheapest third" screen and showed no consistent additional return.</li>
         </ol>
+        <p>The result was not what I had hoped to find. But it was what the evidence showed.</p>
         <h3>Why the result is a null, not a failure</h3>
-        <p>The rules are published, well-known ideas applied to large companies using data everyone has. My own design document expected an edge of one to three points a year at best.</p>
-        <p>The test cannot see an edge that small. Ten years of today's surviving companies gives error bars of about plus or minus 1.7 points. Error bars are the range the true answer could plausibly sit in, and that range is wider than the edge I was looking for.</p>
-        <p>This is the real lesson. No further engineering fixes it. Every new variant (the fourth form was the latest) is another draw on the same ten years, which makes the test weaker, not stronger. The effort went into trust (careful data, frozen rules, audited claims) around a signal that was never shown to exist.</p>
+        <p>The rules are based on established, well-known investment ideas applied to large companies using data that is publicly available. My original design document expected an advantage of one to three percentage points per year at best.</p>
+        <p>The problem was that the test could not reliably detect an advantage that small.</p>
+        <p>Using ten years of data from companies that still exist today produces error bars of approximately plus or minus 1.7 percentage points. Error bars describe the range within which the true result could plausibly lie. In this case, that range is wider than the advantage I was trying to identify.</p>
+        <p>This is where the project taught me something more important than any individual investment result.</p>
+        <p>No amount of additional engineering can fix a limitation in the evidence itself.</p>
+        <p>Every new version, including the fourth and latest, is another attempt to extract a result from the same ten years of data. That does not make the evidence stronger. It increases the risk of finding patterns that look meaningful but are not.</p>
+        <p>I had spent a considerable amount of time building the infrastructure around the investment signal: careful data handling, fixed rules, repeatable results and audited explanations.</p>
+        <p>But the signal itself had never been shown to exist.</p>
         <h3>What I got wrong</h3>
+        <p>Looking back, there were three main mistakes.</p>
         <ul>
-          <li>I kept building after the question was already answered. The honest reading of the evidence arrived well before the last tens of thousands of lines.</li>
-          <li>I measured the wrong thing for the gate. The exclusion gate's real job is avoiding companies that fail and vanish, but those companies are not in the data, so the backtest is blind to exactly what the gate does well.</li>
-          <li>I let a verdict outrun its evidence. BUY, HOLD, SELL and "clears the hurdle" read like calls. The data supports them only as readings.</li>
+          <li><strong>I kept building after the question had already been answered.</strong> The honest interpretation of the evidence was available well before the final tens of thousands of lines of code. I should have recognised that sooner.</li>
+          <li><strong>I measured the wrong thing for the exclusion gate.</strong> Its real purpose is to help avoid companies that fail and disappear. But those companies are missing from the historical data. The backtest is therefore blind to exactly the type of outcome the gate is designed to prevent.</li>
+          <li><strong>I let the verdict outrun the evidence.</strong> Labels such as BUY, HOLD, SELL and "clears the hurdle" sound like investment recommendations. The data only supports treating them as analytical readings, not firm calls.</li>
         </ul>
         <h3>The case against my conclusion</h3>
-        <p>The strongest objection is fair: "no edge shown" is not "no edge", and the test cannot rule out a one-point edge. A checklist that stops one bad purchase may also be worth more than any edge, and no backtest here measured that. The fourth form's +2.0 points since 2022 is a lead, but one seen after the fact, so I treat it as a question for the forward tests, not a result.</p>
+        <p>There is a fair challenge to my conclusion: "no edge shown" does not mean "no edge exists".</p>
+        <p>The test cannot rule out an advantage of one percentage point per year. A checklist that prevents even one bad investment might also be worth more than any additional return, and this backtest did not measure that benefit.</p>
+        <p>There is another result worth watching. The fourth version has shown a lead of 2.0 percentage points since 2022. But this was identified after examining the data, rather than established in advance.</p>
+        <p>That makes it an interesting question, not proof of an advantage. I therefore treat it as something for the forward tests to investigate rather than a result to claim.</p>
+        <p>It is important to distinguish between what the evidence shows and what it might be suggesting. The same discipline that led me to publish the null result should also apply when a result looks encouraging.</p>
         <h3>What I'm doing next</h3>
         <ul>
-          <li>Letting the forward tests report before building anything more. The scoreboard's first scoring is in January 2027. I plan to reopen active development only if it shows something.</li>
-          <li>Keeping the company page as my own checklist and the exclusion gate as a warning list, along with the company table, the peer groups and the backtest harness.</li>
-          <li>Considering what to retire: BUY, HOLD and SELL as verdicts, new lenses and versions, the ETF lenses (they only sort funds by fee and size), and the four-specialist narration machinery.</li>
+          <li><strong>Waiting for the forward tests.</strong> The scoreboard's first scoring is in January 2027. I plan to reopen active development only if the results show something worth pursuing.</li>
+          <li><strong>Keeping the parts that remain useful.</strong> The company analysis page will remain as my own investment checklist, alongside the exclusion gate as a warning list, the company table, peer groups and the backtest harness.</li>
+          <li><strong>Simplifying the tool for outside testers.</strong> Fund analysis, the scoreboard, the judge panel and the four-specialist write-up are now hidden. One AI model writes a short plain-English summary instead.</li>
         </ul>
+        <p>The focus now is on letting the evidence accumulate rather than building more features in the hope of finding a better result.</p>
         <h3>Patterns worth reusing</h3>
-        <p>Three habits came out of this, and they travel well beyond investing:</p>
+        <p>Three principles came out of this project. They apply well beyond investment analysis.</p>
         <ol>
-          <li>A model writes, code checks every claim. Language models draft; plain code verifies.</li>
-          <li>Abstain rather than guess. A missing input should produce "unknown", never a made-up pass or fail.</li>
-          <li>Fix the rules before the run. Deciding the test in advance is the only defence against fooling yourself with your own data.</li>
+          <li><strong>A model writes, code checks every claim.</strong> Language models are good at producing explanations. Code can check whether those explanations are supported by the underlying evidence.</li>
+          <li><strong>Abstain rather than guess.</strong> When information is missing, the correct answer should be "unknown", not an invented pass or fail.</li>
+          <li><strong>Fix the rules before the run.</strong> Defining the methodology in advance is one of the best defences against fooling yourself with your own data.</li>
         </ol>
-        <p>The next domain I apply these to should be one where being right can be checked in weeks, not decades.</p>
+        <p>The next domain where I apply them should be one where the results can be checked in weeks rather than decades.</p>
         <h3>What this means for teams building with AI</h3>
-        <p>Most AI projects I see are built in the same order I built this one: system first, proof later. Teams invest in pipelines, agents and dashboards before checking that the AI actually beats the simple alternative. The cheaper order is the reverse. Define what success looks like, test whether you can even measure it, and compare against a plain baseline before building anything around it. A week spent on that question can save months of engineering.</p>
+        <p>I see many AI projects following the same sequence I initially followed: build the system first, prove its value later.</p>
+        <p>Teams invest in data pipelines, agents and dashboards before establishing whether the AI actually performs better than a simpler alternative.</p>
+        <p>There is a more economical way to approach this.</p>
+        <p>Start by defining what success looks like. Establish whether it can be measured reliably. Then compare the proposed approach against a straightforward baseline before building the surrounding infrastructure.</p>
+        <p>A week spent establishing whether the underlying idea works can save months of building a system around something that never had a measurable advantage in the first place.</p>
         <h3>Takeaway</h3>
-        <p>Before building the infrastructure to trust a signal, check that the test could detect the signal at all. Mine could not, and the most useful thing the project produced was knowing that, with the evidence written down.</p>
+        <p>Before building the infrastructure needed to trust a signal, establish whether your test can detect that signal at all.</p>
+        <p>Mine could not.</p>
+        <p>And in the end, the most useful thing the project produced was not an investment recommendation or another version of the AI council. It was a clear understanding of that limitation, backed by evidence and documented honestly.</p>
       </section>
 
       <section class="p-built">
         <h3>Built with</h3>
-        <div class="card-tags"><span class="tag has-logo"><a class="tag-logo" href="https://www.langchain.com/langgraph" target="_blank" rel="noopener"><img src="../logos/langgraph.svg" alt="LangGraph" height="26" loading="lazy" /></a><span>LangGraph</span></span><span class="tag">Multiple agents</span><span class="tag has-logo"><a class="tag-logo" href="https://finance.yahoo.com/" target="_blank" rel="noopener"><img src="../logos/yahoo-finance.svg" alt="Yahoo Finance" height="26" loading="lazy" /></a><span>yfinance</span></span><span class="tag has-logo"><a class="tag-logo" href="https://eodhd.com/" target="_blank" rel="noopener"><img src="../logos/eodhd.png" alt="EODHD" height="44" loading="lazy" /></a><span>EODHD market data</span></span><span class="tag">Ten year backtests</span><span class="tag">Three model judge panel</span><span class="tag has-logo"><a class="tag-logo" href="https://www.langchain.com/langsmith" target="_blank" rel="noopener"><img src="../logos/langsmith.svg" alt="LangSmith" height="18" loading="lazy" /></a><span>LangSmith tracing</span></span><span class="tag has-logo"><a class="tag-logo" href="https://github.com/" target="_blank" rel="noopener"><img src="../logos/github.svg" alt="GitHub" height="26" loading="lazy" /></a><span>GitHub Actions</span></span></div>
+        <div class="card-tags"><span class="tag has-logo"><a class="tag-logo" href="https://finance.yahoo.com/" target="_blank" rel="noopener"><img src="../logos/yahoo-finance.svg" alt="Yahoo Finance" height="26" loading="lazy" /></a><span>yfinance</span></span><span class="tag has-logo"><a class="tag-logo" href="https://eodhd.com/" target="_blank" rel="noopener"><img src="../logos/eodhd.png" alt="EODHD" height="44" loading="lazy" /></a><span>EODHD market data</span></span><span class="tag">Ten year backtests</span><span class="tag">One audited model call</span><span class="tag has-logo"><a class="tag-logo" href="https://streamlit.io/" target="_blank" rel="noopener"><img src="../logos/streamlit.svg" alt="Streamlit" height="26" loading="lazy" /></a><span>Streamlit</span></span><span class="tag">Cloudflare Access</span></div>
       </section>
 
       <div class="p-cta">
