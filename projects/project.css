@@ -234,6 +234,53 @@ h1 {
   line-height: 1.5;
 }
 
+/* Table inside a section (stacks into blocks on phones) */
+.p-table {
+  width: 100%;
+  margin: 1.2rem 0;
+  border-collapse: collapse;
+  background: var(--card-bg);
+  border: 1px solid var(--rule);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--ink-mid);
+}
+.p-table th, .p-table td { padding: 0.7rem 0.85rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
+.p-table thead th {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--accent);
+  border-bottom: 0;
+}
+.p-table tbody th { font-weight: 500; color: var(--ink); white-space: nowrap; }
+.p-table tbody tr:last-child th, .p-table tbody tr:last-child td { border-bottom: 0; }
+.p-table + p { margin-top: 0; }
+@media (max-width: 640px) {
+  .p-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .p-table, .p-table tbody, .p-table tr, .p-table th, .p-table td { display: block; }
+  .p-table tr { padding: 0.8rem 0.9rem; border-bottom: 1px solid var(--rule); }
+  .p-table tbody tr:last-child { border-bottom: 0; }
+  .p-table th, .p-table td { padding: 0; border: 0; }
+  .p-table tbody th { font-size: 1rem; margin-bottom: 0.3rem; }
+  .p-table td + td { margin-top: 0.5rem; }
+  .p-table td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+}
+
+/* Screenshot inside a section */
+.p-section .p-figure { padding: 0.9rem 0 0.5rem; border-top: 0; }
+.p-section .p-figure img { border: 1px solid var(--rule); border-radius: 4px; background: #fff; }
+
 .p-built {
   padding-top: 1.6rem;
   border-top: 1px solid var(--rule);

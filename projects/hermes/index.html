@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hermes: an office of AI assistants you run from your phone | Kayvon Salari</title>
+  <meta name="description" content="A small team of AI assistants that read my email, spot what needs a reply, draft answers and look for new opportunities, while I only ever talk to one of them." />
+  <link rel="canonical" href="https://kayvonsalari.com/projects/hermes/" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%231d6fd0'/><text x='32' y='46' font-family='Georgia,serif' font-size='42' font-weight='700' text-anchor='middle' fill='white'>K</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../project.css" />
+</head>
+<body style="--accent: #8a5a12;">
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="/">kayvonsalari.com</a>
+    <ul class="nav-links">
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <article class="p-wrap">
+    <a class="p-back" href="/#projects">← All projects</a>
+    <header class="p-head">
+      <svg class="p-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="p-icon-tile" width="32" height="32" rx="9"/><g class="p-icon-glyph" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="10" r="2.6"/><path d="M16 12.6v3.4M9 19.4V16h14v3.4M16 16v3.4"/><circle cx="9" cy="22" r="2.2"/><circle cx="16" cy="22" r="2.2"/><circle cx="23" cy="22" r="2.2"/></g></svg>
+      <p class="p-sector">Agentic AI</p>
+      <h1>Hermes: an office of AI assistants you run from your phone</h1>
+      <p class="p-lead">By eight in the morning, before I have opened my laptop, a small team has already been at work. One assistant has read my inbox and set aside the few emails that actually need me. Another has drafted the reply I would have put off. On scan days, a third has gone looking for new opportunities, from roles to start-ups, and kept only the few worth a look. When I pick up my phone, there is one short message waiting, from the only member of the team I ever talk to: Watson.</p>
+      <p class="p-lead">That is Hermes, an office of AI assistants that work together and get on with their own jobs, while I deal with one point of contact. And it runs at a fraction of what it would cost on Claude alone: the routine work costs about a twentieth as much. It is a working prototype, not a finished product. It still makes mistakes and misses things, it gets better with each round of fixes, and I still use a chat assistant directly for much of my work.</p>
+
+    </header>
+
+    <div class="p-body">
+      <section class="p-section">
+        <h2><span>01</span>The problem</h2>
+        <p>A lot of small, regular work never quite gets done: finding the one email that matters among fifty that do not, spotting a buyer's message on a resale site, scanning job alerts, drafting replies. Each task takes two minutes. Together they eat the morning.</p>
+        <p>A general chatbot can help with any one of them, but only when you sit down and ask. It does not watch your inbox at seven in the morning, and it does not remember what it did yesterday. I wanted to find out whether a small team of AI assistants, each with one clear job, could take this work off my hands, and what it really costs to run one.</p>
+      </section>
+      <section class="p-section">
+        <h2><span>02</span>What it does</h2>
+        <p>Hermes is set up like a small office, with a manager at the front desk and specialists in the back rooms. I only deal with the manager, Watson, from my phone. Watson passes each request to the right specialist, collects the answer and brings it back. The specialists also hand work to each other: when the inbox assistant finds an email that needs a reply, the writer drafts it.</p>
+        <table class="p-table">
+          <thead><tr><th scope="col">Assistant</th><th scope="col">Job</th><th scope="col">AI model</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Watson</th><td data-label="Job">The office manager. Takes my requests, routes them, reports to me three times a day, and only interrupts me when something is urgent. Can read and sort my to-do list.</td><td data-label="AI model">DeepSeek V4 Flash, an open model from China</td></tr>
+            <tr><th scope="row">Postman</th><td data-label="Job">Watches my inbox. Flags the emails that need me, including buyer messages on items I am selling, and says what each one actually says.</td><td data-label="AI model">DeepSeek V4 Flash</td></tr>
+            <tr><th scope="row">Orwell</th><td data-label="Job">The writer. Turns rough notes into emails and replies in English and German, and saves them as drafts. He never sends anything himself.</td><td data-label="AI model">OpenAI GPT-5.4 mini, whose writing sounds more natural to me</td></tr>
+            <tr><th scope="row">Jarvis</th><td data-label="Job">The opportunity seeker. Give him a brief and he goes out and finds what fits it, checks each find against clear rules, and comes back with a short list and a link for each. Today he looks for roles that suit me and start-ups worth talking to. A new brief points him at a new kind of opportunity.</td><td data-label="AI model">DeepSeek V4 Flash</td></tr>
+            <tr><th scope="row">Architect</th><td data-label="Job">Plans changes to my code projects and can read them. The actual changes are made by a separate coding tool, and nothing goes live without my approval.</td><td data-label="AI model">Claude Fable 5.2 (Anthropic), for the hardest reasoning, with a hard spending cap. A cheaper Kimi model is being tested alongside it</td></tr>
+            <tr><th scope="row">Gekko</th><td data-label="Job">The investment analyst. Retired; see section 04.</td><td data-label="AI model">Claude</td></tr>
+          </tbody>
+        </table>
+        <p>The office deliberately mixes models from different companies and countries, each picked for its job and its price. In my own code-scored tests, DeepSeek sorted and routed as well as or better than a paid Claude model, at about a twentieth of the cost. It runs on a host outside China, set so my data is not kept, with a second provider as backup. Where data is most personal, the choice is stricter: my investment holdings were never handed to an assistant, which is part of why Gekko was retired.</p>
+        <p>Nothing important happens without me. Assistants draft, suggest and report. Sending, applying and approving stay with a person.</p>
+      </section>
+      <section class="p-section">
+        <h2><span>03</span>How it works</h2>
+        <p>The office runs on Hermes Agent, a free open-source framework, on a spare laptop at home that stays on and restarts itself after a power cut or update.</p>
+        <ol>
+          <li><strong>Talking to it.</strong> I message Watson through a Telegram chat on my phone, wherever I am.</li>
+          <li><strong>Seeing what it does.</strong> A dashboard gives me a visual overview of the whole team, showing each assistant, its role and what it is handling. It also shows how many requests each assistant handled, what worked, what failed and what it cost. Costs are broken down by day, week, month and all time. It is reachable from my phone over a private network, not the open internet.
+            <figure class="p-figure">
+              <a href="hermes-dashboard.png" target="_blank" rel="noopener" title="Open full size"><img src="hermes-dashboard.png" alt="The Hermes dashboard: one card per assistant, with requests, results and costs." width="1172" height="755" loading="lazy" /></a>
+              <figcaption>The Hermes dashboard: one card per assistant, with requests, results and costs.</figcaption>
+            </figure>
+          </li>
+          <li><strong>The right model for each job.</strong> Not every assistant needs the most expensive AI. Routine sorting runs on a low-cost open model, which in my own code-scored tests did as well or better than the paid one at a fraction of the price. Writing runs on an OpenAI model. Planning code runs on a top Claude model, with a cheaper Kimi model being tested alongside it. Every cheaper model has a backup in case its provider is busy.</li>
+          <li><strong>Keeping costs in check.</strong> Each paid connection has a hard spending cap, and costs are shown per assistant on the dashboard.</li>
+          <li><strong>Keeping it safe.</strong> Assistants only get the access their job needs: the writer can create drafts but not send them, and no assistant can push code live. The whole setup lives in a private code repository, so it can be rebuilt on another machine.</li>
+          <li><strong>Testing.</strong> Each assistant has a set of test cases, but the test that counts is a real request through Telegram and back.</li>
+        </ol>
+      </section>
+      <section class="p-section">
+        <h2><span>04</span>What came out of it</h2>
+        <p>A working office: every assistant answers through Watson in a real Telegram chat, the scheduled reports and inbox checks run on their own, and the laptop recovers from restarts without anyone logging in.</p>
+        <p>It also showed where agents earn their place and where they do not.</p>
+        <ul>
+          <li><strong>Testing cost more than working.</strong> In the first busy days, about six times more money went on automated test runs than on the assistants' real work. Tests now need my approval before they run.</li>
+          <li><strong>Each assistant needed real tuning.</strong> Early versions missed emails, flagged routine notices as urgent, or sent jobs that did not fit. Rules that sound obvious had to be written down and checked one by one.</li>
+          <li><strong>Jarvis became an opportunity seeker.</strong> Jarvis started as a job hunter. He is now an opportunity seeker: give him a brief and he finds what fits it, whether that is a role, a start-up or something else, and every find comes with a link I can check.</li>
+          <li><strong>Gekko was retired.</strong> There was no regular work for him: asking an AI chat directly gave answers as good or better, and my broker and finance apps already send daily updates. He would also have needed access to my personal holdings, a risk that was not worth taking for so little benefit. He stays on the dashboard as a documented experiment.</li>
+        </ul>
+        <p>The honest question for a single user is whether an office of agents beats a good chat subscription plus a few scheduled jobs. For some tasks it does not, and knowing which ones is part of the result.</p>
+      </section>
+      <section class="p-section">
+        <h2><span>05</span>What I learned</h2>
+        <ul>
+          <li><strong>Give an assistant a job, not a title.</strong> The assistants that work have one narrow task and clear rules. The ones that struggled had broad roles like "investment analyst".</li>
+          <li><strong>Not every task needs an agent.</strong> If a single prompt on a schedule can do the job, an agent only adds cost and things to maintain. An agent earns its place when it has to remember, decide between steps, or hand work to another assistant.</li>
+          <li><strong>The cheapest model is often good enough.</strong> For sorting and routing, a low-cost open model matched or beat a paid one in my own tests. Save the expensive models for planning and hard reasoning.</li>
+          <li><strong>Count the cost of testing, not just running.</strong> Test runs can quietly cost more than the work itself. Agree what a test costs before it runs.</li>
+          <li><strong>Access is a risk decision.</strong> Every connection an assistant gets is something that can go wrong. Give each one only what its job needs, and retire assistants whose access outweighs their value.</li>
+          <li><strong>People stay in charge.</strong> Assistants draft and suggest. Sending, applying and approving stay with a person.</li>
+          <li><strong>Test the real route.</strong> A test only counts when it goes through the same path the user takes: a message on the phone, and an answer back.</li>
+        </ul>
+        <p>The office is not finished. Like any new team, it is still learning the job, and the most useful part of building it has been finding out which work is worth handing over and which is not.</p>
+      </section>
+
+      <section class="p-built">
+        <h3>Built with</h3>
+        <div class="card-tags"><span class="tag has-logo"><a class="tag-logo" href="https://hermes-agent.nousresearch.com/" target="_blank" rel="noopener"><img src="../logos/hermes-agent.png" alt="Hermes Agent" height="34" loading="lazy" /></a><span>Hermes Agent (Nous Research)</span></span><span class="tag has-logo"><a class="tag-logo" href="https://telegram.org/" target="_blank" rel="noopener"><img src="../logos/telegram.svg" alt="Telegram" height="26" loading="lazy" /></a><span>Telegram</span></span><span class="tag has-logo"><a class="tag-logo" href="https://tailscale.com/" target="_blank" rel="noopener"><img src="../logos/tailscale.svg" alt="Tailscale" height="26" loading="lazy" /></a><span>Tailscale</span></span><span class="tag has-logo"><a class="tag-logo" href="https://www.deepseek.com/" target="_blank" rel="noopener"><img src="../logos/deepseek.svg" alt="DeepSeek" height="26" loading="lazy" /></a><span>DeepSeek</span></span><span class="tag has-logo"><a class="tag-logo" href="https://openrouter.ai/" target="_blank" rel="noopener"><img src="../logos/openrouter.svg" alt="OpenRouter" height="26" loading="lazy" /></a><span>OpenRouter</span></span><span class="tag has-logo"><a class="tag-logo" href="https://openai.com/" target="_blank" rel="noopener"><img src="../logos/openai.svg" alt="OpenAI" height="34" loading="lazy" /></a><span>OpenAI</span></span><span class="tag has-logo"><a class="tag-logo" href="https://www.anthropic.com/claude" target="_blank" rel="noopener"><img src="../logos/claude.svg" alt="Claude" height="26" loading="lazy" /></a><span>Claude (Anthropic)</span></span><span class="tag has-logo"><a class="tag-logo" href="https://www.promptfoo.dev/" target="_blank" rel="noopener"><img src="../logos/promptfoo.svg" alt="Promptfoo" height="28" loading="lazy" /></a><span>Promptfoo</span></span><span class="tag has-logo"><a class="tag-logo" href="https://github.com/" target="_blank" rel="noopener"><img src="../logos/github.svg" alt="GitHub" height="26" loading="lazy" /></a><span>GitHub</span></span></div>
+      </section>
+    </div>
+
+    <nav class="p-pn" aria-label="More projects">
+      <a class="pn pn-prev" href="../databricks-underwriting-agent/"><span class="pn-label">← Previous</span><span class="pn-title">Mortgage paperwork to decision on Databricks</span></a><a class="pn pn-next" href="../duallens/"><span class="pn-label">Next →</span><span class="pn-title">DualLens: AI powered investment research</span></a>
+    </nav>
+  </article>
+</main>
+
+<footer>
+  © 2026 Kayvon Salari · Built with intention · Hosted on GitHub Pages
+</footer>
+
+</body>
+</html>
